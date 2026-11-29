@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · **Italiano** · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Versione:** 2.3.3 · **Ultimo aggiornamento:** 2026-11-22
+**Versione:** 2.4.0 · **Ultimo aggiornamento:** 2026-11-29
 
 Lingue dell'interfaccia: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 
@@ -116,3 +116,9 @@ Alexio — Alexandru-Ionuț Chiuță, contatto: alexio@trom.tf
 ## Riepilogo
 
 Threads fără cont («Threads senza account») è un visualizzatore in un unico file per post pubblici di Threads, in 8 lingue. Incolli link di singoli post; recupera l'oEmbed di Meta (eventualmente tramite un tuo proxy CORS HTTPS) e mostra un embed ripulito. La risposta oEmbed non viene mai iniettata così com'è. Nessun account, nessuna analitica, nessuna archiviazione nel browser, ma Meta vede il tuo IP e i post che visualizzi, e carica il proprio embed.js. Licenza: MIT (vedi LICENSE).
+
+## Riepilogo per piattaforma, fragilità e archivio locale (2.4.0)
+
+- **Riepilogo visibile «Cosa vede la piattaforma / cosa resta in locale»** (Meta) sopra il modulo, in 8 lingue.
+- **Indicatore «fragile» con data di verifica (2026-11-29):** è stato letto l'annuncio ufficiale di Meta del 15.06.2026; l'endpoint reale `graph.threads.net` ed `embed.js` **non** si sono potuti provare dall'ambiente di sviluppo.
+- **Archivio locale con SHA-256 e data in una busta `.fff.json`:** ogni voce dell'archivio mostra la sua impronta SHA-256 e si può scaricare come busta (forma di trasporto «compat», `text/markdown`). Calcolo nel browser; nessuna nuova richiesta di rete. I nuovi testi sono traduzioni assistite da IA.

@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · **Deutsch** · [Magyar](README.hu.md)
 
-**Version:** 2.3.3 · **Zuletzt aktualisiert:** 2026-11-22
+**Version:** 2.4.0 · **Zuletzt aktualisiert:** 2026-11-29
 
 Oberflächensprachen: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 
@@ -116,3 +116,9 @@ Alexio — Alexandru-Ionuț Chiuță, Kontakt: alexio@trom.tf
 ## Zusammenfassung
 
 Threads fără cont („Threads ohne Konto“) ist ein Einzeldatei-Betrachter für öffentliche Threads-Beiträge, in 8 Sprachen. Sie fügen Links einzelner Beiträge ein; er ruft das oEmbed von Meta ab (optional über Ihren eigenen HTTPS-CORS-Proxy) und stellt ein bereinigtes Embed dar. Die oEmbed-Antwort wird nie unverändert eingefügt. Kein Konto, keine Analysen, keine Browser-Speicherung, aber Meta sieht Ihre IP und die Beiträge, die Sie ansehen, und lädt sein eigenes embed.js. Lizenz: MIT (siehe LICENSE).
+
+## Plattform-Zusammenfassung, Fragilität und lokales Archiv (2.4.0)
+
+- **Sichtbare Zusammenfassung „Was die Plattform sieht / was lokal bleibt“** (Meta) über dem Formular, in 8 Sprachen.
+- **Markierung „fragil“ mit Prüfdatum (2026-11-29):** Die offizielle Meta-Ankündigung vom 15.06.2026 wurde gelesen; der echte Endpunkt `graph.threads.net` und `embed.js` konnten aus der Entwicklungsumgebung **nicht** getestet werden.
+- **Lokales Archiv mit SHA-256 und Datum im `.fff.json`-Umschlag:** Jeder Archiveintrag zeigt seinen SHA-256-Fingerabdruck und lässt sich als Umschlag herunterladen (Transportform „compat“, `text/markdown`). Berechnung im Browser; keine neuen Netzwerkanfragen. Die neuen Texte sind KI-gestützte Übersetzungen (automatische Übersetzung).

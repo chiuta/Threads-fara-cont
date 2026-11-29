@@ -2,6 +2,11 @@
 
 Format SemVer (MAJOR.MINOR.PATCH).
 
+## 2.4.0 — 2026-11-29
+
+- Nou: rezumat vizibil „Ce vede platforma / ce rămâne local” (8 limbi) cu marcajul „fragil” și data ultimei verificări (2026-11-29: citit anunțul oficial Meta din 15.06.2026; endpoint-ul real și embed.js netestate din mediul de dezvoltare).
+- Nou: arhiva de fire arată amprenta SHA-256 a fiecărei intrări și se descarcă ca plic `.fff.json` (per intrare sau toate cele vizibile), cu data arhivării. Calcul în browser, fără cereri noi de rețea. Textele noi în fr/it/es/pt/de/hu sunt traduceri asistate de AI.
+
 ## 2.3.3 — 2026-11-20
 
 - fff-kit 1.8.1: când `localStorage`/`sessionStorage` aruncă sau lipsesc (cookie-uri și date de site blocate, WebView fără stocare, `<iframe sandbox>`), kitul pune în loc o stocare în memorie, iar pagina pornește în loc să se oprească; datele nu se păstrează după închiderea paginii

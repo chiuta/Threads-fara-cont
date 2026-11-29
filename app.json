@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "threads-fara-cont",
   "name": "Threads fără cont",
-  "version": "2.3.3",
-  "updated": "2026-11-22",
+  "version": "2.4.0",
+  "updated": "2026-11-29",
   "description": "Vizualizator de postări publice Threads, fără cont, prin embed-ul oficial Meta. 8 limbi. Fără analitice; conținutul embed se încarcă de la Meta.",
   "egress": [
     {
@@ -49,11 +49,12 @@
     "clipboard",
     "serviceWorker",
     "localStorage",
+    "Web Crypto",
     "WebGL"
   ],
   "storageKeys": [],
-  "sizeBytes": 634939,
-  "sha256": "9a725941c2b1e841f160368b82101bda140d3dab702905bf8dd95deef4219248",
+  "sizeBytes": 652810,
+  "sha256": "df7a7d8f4158324a8df697e397914c7060b2bc696cdc431b73a52c14421fa24a",
   "csp": {
     "present": true,
     "directives": {

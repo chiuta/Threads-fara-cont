@@ -2,7 +2,7 @@
 
 **English** · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Version:** 2.3.3 · **Last updated:** 2026-11-22
+**Version:** 2.4.0 · **Last updated:** 2026-11-29
 
 **Status:** stable. **Offline:** no — posts load from Meta (graph.threads.net, embed.js) only when you add them; the interface, import/export and the local archive work without internet.
 
@@ -120,3 +120,9 @@ Alexio — Alexandru-Ionuț Chiuță, contact: alexio@trom.tf
 ## Summary
 
 Threads fără cont ("Threads without an account") is a single-file viewer for public Threads posts, in 8 languages. You paste individual post links; it fetches Meta's oEmbed (optionally via your own HTTPS CORS proxy) and renders a sanitised embed. The oEmbed response is never injected raw. No account, no analytics, no browser storage, but Meta sees your IP and the posts you view, and loads its own embed.js. License: MIT (see LICENSE).
+
+## Platform summary, fragility and local archive (2.4.0)
+
+- **Visible summary “What the platform sees / what stays local”** (Meta) above the composer, in 8 languages: what Meta and a proxy you configure receive, and what stays in your browser.
+- **“Fragile” marker with a check date (2026-11-29):** what was done is reading Meta’s official announcement of 2026-06-15 (“tokenless access to Meta oEmbed APIs”). The live `graph.threads.net` endpoint and `embed.js` could **not** be tested from the development environment, so the app does not claim they work.
+- **Local archive with SHA-256 and date in a `.fff.json` envelope:** every thread-archive entry shows its SHA-256 fingerprint (of the JSON array `[url, author, post date, archive date (ISO), text]`) and can be downloaded as an envelope (compat transport form, `text/markdown`, `created` = archive date, `source.id = sha256:<fingerprint>`); “Download archive .fff.json” exports the visible entries with their fingerprints. Computed in the browser; no new network requests. The new texts in fr/it/es/pt/de/hu are AI-assisted translations.

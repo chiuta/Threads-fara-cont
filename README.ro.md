@@ -2,7 +2,7 @@
 
 [English](README.md) · **Română** · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Versiune:** 2.3.3 · **Ultima actualizare:** 2026-11-22
+**Versiune:** 2.4.0 · **Ultima actualizare:** 2026-11-29
 
 **Stare:** stabil. **Offline:** nu — postările se încarcă de la Meta (graph.threads.net, embed.js) doar când le adaugi; interfața, importul/exportul și arhiva locală funcționează fără internet.
 
@@ -120,3 +120,9 @@ Alexio — Alexandru-Ionuț Chiuță, contact: alexio@trom.tf
 ## Rezumat
 
 Threads fără cont este un vizualizator într-un singur fișier pentru postări publice Threads, în 8 limbi. Lipești linkuri către postări individuale; aplicația preia oEmbed de la Meta (opțional printr-un proxy CORS HTTPS al tău) și redă o încorporare sanitizată. Răspunsul oEmbed nu este niciodată injectat brut. Fără cont, fără analitice, fără stocare în browser, dar Meta îți vede adresa IP și postările pe care le vizualizezi și își încarcă propriul embed.js. Licență: MIT (vezi LICENSE).
+
+## Rezumat per platformă, fragilitate și arhivă locală (2.4.0)
+
+- **Rezumat vizibil „Ce vede platforma / ce rămâne local”** (Meta) deasupra formularului, în 8 limbi: ce primesc Meta și proxy-ul configurat de tine și ce rămâne în browser.
+- **Marcaj „fragil” cu data verificării (2026-11-29):** s-a citit anunțul oficial Meta din 15.06.2026 („tokenless access to Meta oEmbed APIs”). Endpoint-ul real `graph.threads.net` și `embed.js` **nu** au putut fi testate din mediul de dezvoltare, deci aplicația nu afirmă că funcționează.
+- **Arhivă locală cu SHA-256 și dată în plic `.fff.json`:** fiecare intrare din arhiva de fire arată amprenta SHA-256 (a matricei JSON `[url, autor, data postării, data arhivării (ISO), text]`) și poate fi descărcată ca plic (forma de transport „compat”, `text/markdown`, `created` = data arhivării, `source.id = sha256:<amprenta>`); „Descarcă arhiva .fff.json” exportă intrările vizibile cu amprentele lor. Calculat în browser; nicio cerere nouă de rețea. Textele noi în fr/it/es/pt/de/hu sunt traduceri asistate de AI.

@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · **Magyar**
 
-**Verzió:** 2.3.3 · **Utolsó frissítés:** 2026-11-22
+**Verzió:** 2.4.0 · **Utolsó frissítés:** 2026-11-29
 
 A felület nyelvei: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 
@@ -116,3 +116,9 @@ Alexio — Alexandru-Ionuț Chiuță, kapcsolat: alexio@trom.tf
 ## Összefoglaló
 
 A Threads fără cont („Threads fiók nélkül”) egyetlen fájlból álló megjelenítő nyilvános Threads-bejegyzésekhez, 8 nyelven. Egyes bejegyzések hivatkozásait illeszted be; lekéri a Meta oEmbedjét (opcionálisan a saját HTTPS CORS-proxyd segítségével), és megtisztított beágyazást jelenít meg. Az oEmbed-választ soha nem szúrja be nyersen. Nincs fiók, nincs analitika, nincs böngészőtárolás, de a Meta látja az IP-det és a megtekintett bejegyzéseket, és betölti a saját embed.js-ét. Licenc: MIT (lásd LICENSE).
+
+## Platformonkénti összefoglaló, törékenység és helyi archívum (2.4.0)
+
+- **Látható összefoglaló „Mit lát a platform / mi marad helyben”** (Meta) az űrlap felett, 8 nyelven.
+- **„Törékeny” jelölés ellenőrzési dátummal (2026-11-29):** elolvastuk a Meta 2026.06.15-i hivatalos közleményét; a valódi `graph.threads.net` végpontot és az `embed.js`-t a fejlesztői környezetből **nem** lehetett kipróbálni.
+- **Helyi archívum SHA-256-tal és dátummal `.fff.json` borítékban:** minden archívumbejegyzés mutatja az SHA-256 ujjlenyomatát, és borítékként letölthető („compat” szállítási forma, `text/markdown`). Számítás a böngészőben; nincs új hálózati kérés. Az új szövegek MI-támogatott (gépi fordítás) fordítások.
