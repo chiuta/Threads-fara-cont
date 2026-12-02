@@ -107,7 +107,7 @@ fff-kit 1.1.4 : cibles tactiles et taille de texte minimale.
 
 ## Licence
 
-MIT — voir le fichier `LICENSE`.
+Apache-2.0 — voir le fichier `LICENSE`.
 
 ## Auteur
 
@@ -115,4 +115,4 @@ Alexio — Alexandru-Ionuț Chiuță, contact : alexio@trom.tf
 
 ## Résumé
 
-Threads fără cont (« Threads sans compte ») est une visionneuse en un seul fichier pour les publications Threads publiques, en 8 langues. Vous collez des liens de publications individuelles ; elle récupère l'oEmbed de Meta (éventuellement via votre propre proxy CORS HTTPS) et affiche un embed assaini. La réponse oEmbed n'est jamais injectée telle quelle. Sans compte, sans analytique, sans stockage dans le navigateur, mais Meta voit votre IP et les publications que vous consultez, et charge son propre embed.js. Licence : MIT (voir LICENSE).
+Threads fără cont (« Threads sans compte ») est une visionneuse en un seul fichier pour les publications Threads publiques, en 8 langues. Vous collez des liens de publications individuelles ; elle récupère l'oEmbed de Meta (éventuellement via votre propre proxy CORS HTTPS) et affiche un embed assaini. La réponse oEmbed n'est jamais injectée telle quelle. Sans compte, sans analytique, sans stockage dans le navigateur, mais Meta voit votre IP et les publications que vous consultez, et charge son propre embed.js. Licence : Apache-2.0 (voir LICENSE).

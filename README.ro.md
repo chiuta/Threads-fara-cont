@@ -111,7 +111,7 @@ fff-kit 1.1.4: ținte tactile și text minim.
 
 ## Licență
 
-MIT — vezi fișierul `LICENSE`.
+Apache-2.0 — vezi fișierul `LICENSE`.
 
 ## Autor
 
@@ -119,4 +119,4 @@ Alexio — Alexandru-Ionuț Chiuță, contact: alexio@trom.tf
 
 ## Rezumat
 
-Threads fără cont este un vizualizator într-un singur fișier pentru postări publice Threads, în 8 limbi. Lipești linkuri către postări individuale; aplicația preia oEmbed de la Meta (opțional printr-un proxy CORS HTTPS al tău) și redă o încorporare sanitizată. Răspunsul oEmbed nu este niciodată injectat brut. Fără cont, fără analitice, fără stocare în browser, dar Meta îți vede adresa IP și postările pe care le vizualizezi și își încarcă propriul embed.js. Licență: MIT (vezi LICENSE).
+Threads fără cont este un vizualizator într-un singur fișier pentru postări publice Threads, în 8 limbi. Lipești linkuri către postări individuale; aplicația preia oEmbed de la Meta (opțional printr-un proxy CORS HTTPS al tău) și redă o încorporare sanitizată. Răspunsul oEmbed nu este niciodată injectat brut. Fără cont, fără analitice, fără stocare în browser, dar Meta îți vede adresa IP și postările pe care le vizualizezi și își încarcă propriul embed.js. Licență: Apache-2.0 (vezi LICENSE).

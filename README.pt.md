@@ -107,7 +107,7 @@ fff-kit 1.1.4: alvos de toque e tamanho mínimo do texto.
 
 ## Licença
 
-MIT — ver o ficheiro `LICENSE`.
+Apache-2.0 — ver o ficheiro `LICENSE`.
 
 ## Autor
 
@@ -115,4 +115,4 @@ Alexio — Alexandru-Ionuț Chiuță, contacto: alexio@trom.tf
 
 ## Resumo
 
-Threads fără cont («Threads sem conta») é um visualizador de um único ficheiro para publicações públicas do Threads, em 8 idiomas. Cola ligações de publicações individuais; obtém o oEmbed da Meta (opcionalmente através de um proxy CORS HTTPS seu) e apresenta um embed higienizado. A resposta oEmbed nunca é injetada tal como está. Sem conta, sem análise de utilização, sem armazenamento no navegador, mas a Meta vê o seu IP e as publicações que visualiza, e carrega o seu próprio embed.js. Licença: MIT (ver LICENSE).
+Threads fără cont («Threads sem conta») é um visualizador de um único ficheiro para publicações públicas do Threads, em 8 idiomas. Cola ligações de publicações individuais; obtém o oEmbed da Meta (opcionalmente através de um proxy CORS HTTPS seu) e apresenta um embed higienizado. A resposta oEmbed nunca é injetada tal como está. Sem conta, sem análise de utilização, sem armazenamento no navegador, mas a Meta vê o seu IP e as publicações que visualiza, e carrega o seu próprio embed.js. Licença: Apache-2.0 (ver LICENSE).

@@ -107,7 +107,7 @@ fff-kit 1.1.4: target touch e dimensione minima del testo.
 
 ## Licenza
 
-MIT — vedi il file `LICENSE`.
+Apache-2.0 — vedi il file `LICENSE`.
 
 ## Autore
 
@@ -115,4 +115,4 @@ Alexio — Alexandru-Ionuț Chiuță, contatto: alexio@trom.tf
 
 ## Riepilogo
 
-Threads fără cont («Threads senza account») è un visualizzatore in un unico file per post pubblici di Threads, in 8 lingue. Incolli link di singoli post; recupera l'oEmbed di Meta (eventualmente tramite un tuo proxy CORS HTTPS) e mostra un embed ripulito. La risposta oEmbed non viene mai iniettata così com'è. Nessun account, nessuna analitica, nessuna archiviazione nel browser, ma Meta vede il tuo IP e i post che visualizzi, e carica il proprio embed.js. Licenza: MIT (vedi LICENSE).
+Threads fără cont («Threads senza account») è un visualizzatore in un unico file per post pubblici di Threads, in 8 lingue. Incolli link di singoli post; recupera l'oEmbed di Meta (eventualmente tramite un tuo proxy CORS HTTPS) e mostra un embed ripulito. La risposta oEmbed non viene mai iniettata così com'è. Nessun account, nessuna analitica, nessuna archiviazione nel browser, ma Meta vede il tuo IP e i post che visualizzi, e carica il proprio embed.js. Licenza: Apache-2.0 (vedi LICENSE).

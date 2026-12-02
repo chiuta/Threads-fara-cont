@@ -107,7 +107,7 @@ fff-kit 1.1.4: érintési célok és minimális szövegméret.
 
 ## Licenc
 
-MIT — lásd a `LICENSE` fájlt.
+Apache-2.0 — lásd a `LICENSE` fájlt.
 
 ## Szerző
 
@@ -115,4 +115,4 @@ Alexio — Alexandru-Ionuț Chiuță, kapcsolat: alexio@trom.tf
 
 ## Összefoglaló
 
-A Threads fără cont („Threads fiók nélkül”) egyetlen fájlból álló megjelenítő nyilvános Threads-bejegyzésekhez, 8 nyelven. Egyes bejegyzések hivatkozásait illeszted be; lekéri a Meta oEmbedjét (opcionálisan a saját HTTPS CORS-proxyd segítségével), és megtisztított beágyazást jelenít meg. Az oEmbed-választ soha nem szúrja be nyersen. Nincs fiók, nincs analitika, nincs böngészőtárolás, de a Meta látja az IP-det és a megtekintett bejegyzéseket, és betölti a saját embed.js-ét. Licenc: MIT (lásd LICENSE).
+A Threads fără cont („Threads fiók nélkül”) egyetlen fájlból álló megjelenítő nyilvános Threads-bejegyzésekhez, 8 nyelven. Egyes bejegyzések hivatkozásait illeszted be; lekéri a Meta oEmbedjét (opcionálisan a saját HTTPS CORS-proxyd segítségével), és megtisztított beágyazást jelenít meg. Az oEmbed-választ soha nem szúrja be nyersen. Nincs fiók, nincs analitika, nincs böngészőtárolás, de a Meta látja az IP-det és a megtekintett bejegyzéseket, és betölti a saját embed.js-ét. Licenc: Apache-2.0 (lásd LICENSE).
