@@ -2,6 +2,9 @@
 
 [English](README.md) · [Română](README.ro.md) · **Français** · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
+<!-- p0-notice -->
+> **Limite:** Non testé avec le véritable point d'accès oEmbed de Meta : seul un fetch simulé a été utilisé. L'affirmation selon laquelle l'oEmbed de Threads fonctionne sans jeton vient d'une annonce de Meta et n'a pas été vérifiée de façon indépendante ; si un jeton est requis, le chargement des publications échouera. Le proxy CORS facultatif n'a jamais été déployé sur un compte réel, et un proxy public voit les liens ajoutés et pourrait modifier les réponses. Les publications chargées viennent de Meta, qui voit votre IP.
+
 **Version :** 2.3.4 · **Dernière mise à jour :** 2026-11-30
 
 Langues de l'interface : **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**

@@ -2,6 +2,9 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Português** · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
+<!-- p0-notice -->
+> **Limite:** Não testado com o endpoint oEmbed real da Meta: só foi usado um fetch simulado. A afirmação de que o oEmbed do Threads funciona sem token vem de um anúncio da Meta e não foi verificada de forma independente; se for exigido um token, o carregamento das publicações falhará. O proxy CORS opcional nunca foi instalado numa conta real, e um proxy público vê as ligações que adiciona e pode alterar as respostas. As publicações que carregam vêm da Meta, que vê o seu IP.
+
 **Versão:** 2.3.4 · **Última atualização:** 2026-11-30
 
 Idiomas da interface: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**

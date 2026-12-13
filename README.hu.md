@@ -2,6 +2,9 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · **Magyar**
 
+<!-- p0-notice -->
+> **Korlát:** A valódi Meta oEmbed végponttal nem tesztelték: csak szimulált fetch-et használtak. Az az állítás, hogy a Threads oEmbed token nélkül működik, egy Meta-bejelentésből származik, és nem ellenőrizték függetlenül; ha tokent kér, a bejegyzések betöltése sikertelen lesz. Az opcionális CORS-proxyt soha nem telepítették valódi fiókon, és egy nyilvános proxy látja a hozzáadott hivatkozásokat, és módosíthatja a válaszokat. A betöltött bejegyzések a Metától jönnek, amely látja az IP-címét.
+
 **Verzió:** 2.3.4 · **Utolsó frissítés:** 2026-11-30
 
 A felület nyelvei: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
