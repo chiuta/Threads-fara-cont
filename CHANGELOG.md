@@ -2,6 +2,10 @@
 
 Format SemVer (MAJOR.MINOR.PATCH).
 
+## Nereleasat
+
+- Teste: `tests/i18n-parity.test.mjs` verifică paritatea cheilor de traducere între limbi în blocurile i18n din `index.html` și existența celor 8 fișiere README (fără modificări de cod în aplicație)
+
 ## 2.3.4 — 2026-11-30
 
 fff-kit 1.8.2 + fff-texturi 1.2.0: bara de distribuire strânsă implicit pe orice ecran; «Buy Me a Coffee» apare după câteva minute de utilizare activă, fără să acopere alte elemente; contrast garantat (WCAG) pentru textul de pe texturile fractale.
