@@ -52,13 +52,13 @@
     "WebGL"
   ],
   "storageKeys": [],
-  "sizeBytes": 692984,
-  "sha256": "4191d68fd0efcf2e65513b11798261dd292c95d432ed35888690871ed034da37",
+  "sizeBytes": 695422,
+  "sha256": "28b66e31354ea2a2a776dd234d338bc5d2245efe8de48f79c40cd47125328a34",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "https://www.threads.net https://www.threads.com sha256×6",
+      "script-src": "https://www.threads.net https://www.threads.com sha256×7",
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data: https:",
       "font-src": "https:",
