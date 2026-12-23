@@ -52,8 +52,8 @@
     "WebGL"
   ],
   "storageKeys": [],
-  "sizeBytes": 696761,
-  "sha256": "6a53b8edb193c036c760ce79f3042928c3d15de035d92b22d3d4ad346bd1c0b6",
+  "sizeBytes": 696754,
+  "sha256": "e6568b0bf02054fb3950a9cc61cb7b5106bc9575f1824b3f093b1bdd18cf0faa",
   "csp": {
     "present": true,
     "directives": {
