@@ -7223,7 +7223,7 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
 <meta name="application-version" content="2.4.1">
 <meta name="last-updated" content="2026-12-27">
 <meta name="theme-color" content="#0F0E0D">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src https://www.threads.net https://www.threads.com 'sha256-Xfi2lWpNsue3ofcSa6nKIqNj6Ud5N0Nl6+HJdsYSgNY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-YOXtliafEo00eCEz5wBztZGe8AQywGmkcA1G7T2Ab2A=' 'sha256-TAz/DGg+yPgBvjqvBFWrPz3HQMmT+RcxzCE8h0ihvwk=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-hD5YwK+B1E7yVIoU4ohWVFE7Bmg2F5poTmhE5wGbUZ4=' 'sha256-oYISwcu9ke0o6TuUMNjPJxQw8w6LC6/kQwqsZ5NKdh0='; style-src 'unsafe-inline'; img-src 'self' data: https:; font-src https:; media-src https:; connect-src https:; frame-src https://www.threads.net https://www.threads.com https://*.threads.net https://*.threads.com; base-uri 'none'; form-action 'none'; manifest-src 'self'; worker-src 'self' https://www.threads.net https://www.threads.com; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src https://www.threads.net https://www.threads.com 'sha256-Xfi2lWpNsue3ofcSa6nKIqNj6Ud5N0Nl6+HJdsYSgNY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-YOXtliafEo00eCEz5wBztZGe8AQywGmkcA1G7T2Ab2A=' 'sha256-TAz/DGg+yPgBvjqvBFWrPz3HQMmT+RcxzCE8h0ihvwk=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-xXxXPpxcZTpQ1HnX8aKS1bMZonWI0j6c629tP0RrSSs=' 'sha256-oYISwcu9ke0o6TuUMNjPJxQw8w6LC6/kQwqsZ5NKdh0='; style-src 'unsafe-inline'; img-src 'self' data: https:; font-src https:; media-src https:; connect-src https:; frame-src https://www.threads.net https://www.threads.com https://*.threads.net https://*.threads.com; base-uri 'none'; form-action 'none'; manifest-src 'self'; worker-src 'self' https://www.threads.net https://www.threads.com; upgrade-insecure-requests">
 <!--
   Threads fără cont — vizualizator de postări publice, fără autentificare, în 8 limbi
   (RO/EN/FR/IT/ES/PT/DE). Folosește API-ul oEmbed oficial al Meta
@@ -7634,6 +7634,7 @@ summary{min-height:24px}
       removeLabel: `Elimină din fir`,
       keepLabel: `Ține minte lista în acest browser (doar linkurile, local)`,
       restoreBtn: function (n) { return `Restaurează lista salvată (${n})`; },
+      keepDropConfirm: 'Lista nerestaurată se șterge. Continui?',
       copyBtn: `Copiază`,
       downloadBtn: `Descarcă .txt`,
       downloadJsonBtn: `Descarcă .json`,
@@ -7726,6 +7727,7 @@ summary{min-height:24px}
       removeLabel: `Remove from thread`,
       keepLabel: `Remember the list in this browser (links only, local)`,
       restoreBtn: function (n) { return `Restore saved list (${n})`; },
+      keepDropConfirm: 'The unrestored list will be deleted. Continue?',
       copyBtn: `Copy`,
       downloadBtn: `Download .txt`,
       downloadJsonBtn: `Download .json`,
@@ -7818,6 +7820,7 @@ summary{min-height:24px}
       removeLabel: `Retirer du fil`,
       keepLabel: `Mémoriser la liste dans ce navigateur (liens seulement, en local)`,
       restoreBtn: function (n) { return `Restaurer la liste enregistrée (${n})`; },
+      keepDropConfirm: 'La liste non restaurée sera supprimée. Continuer ?',
       copyBtn: `Copier`,
       downloadBtn: `Télécharger .txt`,
       downloadJsonBtn: `Télécharger .json`,
@@ -7910,6 +7913,7 @@ summary{min-height:24px}
       removeLabel: `Rimuovi dal filo`,
       keepLabel: `Ricorda l'elenco in questo browser (solo i link, in locale)`,
       restoreBtn: function (n) { return `Ripristina l'elenco salvato (${n})`; },
+      keepDropConfirm: 'L’elenco non ripristinato verrà eliminato. Continuare?',
       copyBtn: `Copia`,
       downloadBtn: `Scarica .txt`,
       downloadJsonBtn: `Scarica .json`,
@@ -8002,6 +8006,7 @@ summary{min-height:24px}
       removeLabel: `Quitar del hilo`,
       keepLabel: `Recordar la lista en este navegador (solo los enlaces, en local)`,
       restoreBtn: function (n) { return `Restaurar la lista guardada (${n})`; },
+      keepDropConfirm: 'La lista sin restaurar se borrará. ¿Continuar?',
       copyBtn: `Copiar`,
       downloadBtn: `Descargar .txt`,
       downloadJsonBtn: `Descargar .json`,
@@ -8094,6 +8099,7 @@ summary{min-height:24px}
       removeLabel: `Remover do fio`,
       keepLabel: `Lembrar a lista neste navegador (só os links, localmente)`,
       restoreBtn: function (n) { return `Restaurar a lista guardada (${n})`; },
+      keepDropConfirm: 'A lista não restaurada será apagada. Continuar?',
       copyBtn: `Copiar`,
       downloadBtn: `Transferir .txt`,
       downloadJsonBtn: `Transferir .json`,
@@ -8186,6 +8192,7 @@ summary{min-height:24px}
       removeLabel: `Aus dem Faden entfernen`,
       keepLabel: `Liste in diesem Browser merken (nur Links, lokal)`,
       restoreBtn: function (n) { return `Gespeicherte Liste wiederherstellen (${n})`; },
+      keepDropConfirm: 'Die nicht wiederhergestellte Liste wird gelöscht. Fortfahren?',
       copyBtn: `Kopieren`,
       downloadBtn: `TXT herunterladen`,
       downloadJsonBtn: `JSON herunterladen`,
@@ -8278,6 +8285,7 @@ summary{min-height:24px}
       removeLabel: `Eltávolítás a szálból`,
       keepLabel: `A lista megjegyzése ebben a böngészőben (csak a linkek, helyben)`,
       restoreBtn: function (n) { return `Mentett lista visszaállítása (${n})`; },
+      keepDropConfirm: 'A vissza nem állított lista törlődik. Folytatja?',
       copyBtn: `Másolás`,
       downloadBtn: `.txt letöltése`,
       downloadJsonBtn: `.json letöltése`,
@@ -8395,13 +8403,16 @@ summary{min-height:24px}
     } catch (e) { return []; }
   }
   let persistArmed = false;
+  let pending = [];   // lista salvată încă nerestaurată în acest fir: nu o suprascrie
+  function notInThread(u) { const k = dedupeKey(u); return !state.posts.some(function (p) { return dedupeKey(p.url) === k; }); }
   function persistList() {
     if (!keepChk.checked || !persistArmed) return;
-    lsSet(LS_LIST, JSON.stringify(state.posts.map(function (p) { return p.url; })));
+    pending = pending.filter(notInThread);
+    lsSet(LS_LIST, JSON.stringify(pending.concat(state.posts.map(function (p) { return p.url; })).slice(0, MAX_POSTS)));
   }
   function refreshRestore() {
-    const n = savedUrls().length;
-    const show = keepChk.checked && n > 0 && state.posts.length === 0;
+    const n = pending.filter(notInThread).length;
+    const show = keepChk.checked && n > 0;
     restoreBtn.classList.toggle('hidden', !show);
     if (show) restoreBtn.textContent = t('restoreBtn')(n);
   }
@@ -8968,6 +8979,7 @@ summary{min-height:24px}
     if (url && !validUrl(url)) { arcSay('arcBadUrl'); arcEl.url.focus(); return; }
     const postedOn = arcEl.date.value.trim();
     if (postedOn && !arcDateParts(postedOn)) { arcSay('arcBadDate'); arcEl.date.focus(); return; }
+    arcData = arcLoad();
     if (arcData.length >= ARC_MAX) { arcSay('arcTooMany'); return; }
     const entry = {
       id: 'a' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6),
@@ -8987,7 +8999,7 @@ summary{min-height:24px}
     const act = b.dataset.act;
     if (act === 'cite') arcCopy(arcCite(e, arcEl.fmt.value));
     else if (act === 'md') arcCopy(arcMarkdown(e, arcEl.fmt.value));
-    else if (act === 'del') { arcData = arcData.filter(function (x) { return x.id !== e.id; }); arcPersist(); arcRender(); arcSay('arcDeleted'); }
+    else if (act === 'del') { arcData = arcLoad().filter(function (x) { return x.id !== e.id; }); arcPersist(); arcRender(); arcSay('arcDeleted'); }
     else if (act === 'check') {
       const st = li.querySelector('.arcStatus'); st.textContent = t('arcChecking');
       const reqUrl = buildOembedUrl(e.url), at = new Date().toISOString();
@@ -9001,7 +9013,8 @@ summary{min-height:24px}
         } catch (err) { kind = 'net'; }
         clearTimeout(timer);
       }
-      e.check = { kind: kind, at: at }; arcPersist();
+      arcData = arcLoad(); const fresh = arcData.find(function (x) { return x.id === e.id; });
+      if (fresh) { fresh.check = { kind: kind, at: at }; arcPersist(); }
       const cur = arcEl.list.querySelector('li[data-id="' + e.id + '"] .arcStatus');
       if (cur) cur.textContent = t(kind === 'ok' ? 'arcAlive' : (kind === 'gone' ? 'arcGone' : 'arcNetFail')).replace('{d}', at.slice(0, 16).replace('T', ' ') + ' UTC');
     }
@@ -9021,12 +9034,15 @@ summary{min-height:24px}
 
   keepChk.checked = lsGet(LS_KEEP) === '1';
   keepChk.addEventListener('change', function () {
-    if (keepChk.checked) { lsSet(LS_KEEP, '1'); persistList(); }
-    else { lsDel(LS_KEEP); lsDel(LS_LIST); }
+    if (keepChk.checked) { lsSet(LS_KEEP, '1'); pending = savedUrls(); persistList(); }
+    else {
+      if (pending.some(notInThread) && !confirm(t('restoreBtn')(pending.filter(notInThread).length) + ' — ' + t('keepDropConfirm'))) { keepChk.checked = true; return; }
+      pending = []; lsDel(LS_KEEP); lsDel(LS_LIST);
+    }
     refreshRestore();
   });
   restoreBtn.addEventListener('click', function () {
-    const urls = savedUrls();
+    const urls = pending.filter(notInThread);
     restoreBtn.classList.add('hidden');
     const jobs = [];
     urls.forEach(function (u) {
@@ -9041,6 +9057,16 @@ summary{min-height:24px}
     Promise.all(ws).then(function () { setMsg(t('importDoneMsg')(jobs.length, urls.length)); });
   });
 
+  window.addEventListener('storage', function (e) {
+    if (e.key === LS_ARC || e.key === null) { arcData = arcLoad(); arcRender(); }
+    if (e.key === LS_KEEP || e.key === LS_LIST || e.key === null) {
+      keepChk.checked = lsGet(LS_KEEP) === '1';
+      pending = keepChk.checked ? savedUrls().filter(notInThread) : [];
+      refreshRestore();
+    }
+  });
+
+  pending = keepChk.checked ? savedUrls() : [];
   applyLanguage(detectDefaultLang());
   updateEmptyState();
   persistArmed = true;

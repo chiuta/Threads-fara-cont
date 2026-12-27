@@ -130,6 +130,20 @@ const clip = (p) => p.evaluate(() => window.__clip[window.__clip.length - 1]);
   t('fără pageerror', errs.length === 0, errs.join('|'));
   await ctx.close();
 }
+console.log('Lista salvată și două file');
+{
+  const {ctx, p, errs} = await open(1280, 900);
+  await p.evaluate((u) => { localStorage.setItem('tfc_keep', '1'); localStorage.setItem('tfc_list', JSON.stringify([u])); }, URL1);
+  await p.reload(); await p.waitForTimeout(500);
+  await p.fill('#urlInput', 'https://www.threads.com/@ion/post/XYZ789'); await p.press('#urlInput', 'Enter'); await p.waitForTimeout(300);
+  t('lista salvată nu e suprascrisă', (await p.evaluate(() => JSON.parse(localStorage.getItem('tfc_list')).length)) === 2);
+  t('butonul de restaurare rămâne', await p.isVisible('#restoreBtn'));
+  const q = await ctx.newPage(); await q.goto(FILE); await q.waitForTimeout(500);
+  await save(p, {text: 'din prima'}); await save(q, {text: 'din a doua'});
+  t('două file: arhiva păstrează ambele', (await q.evaluate(() => JSON.parse(localStorage.getItem('tfc_archive')).length)) === 2);
+  t('fără erori', errs.length === 0, errs.join(';'));
+  await ctx.close();
+}
 console.log('Accesibilitate și mobil');
 if (AXE) {
   const {ctx, p} = await open(1280, 900, true);
