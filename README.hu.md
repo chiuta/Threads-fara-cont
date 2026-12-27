@@ -5,7 +5,7 @@
 <!-- p0-notice -->
 > **Korlát:** A valódi Meta oEmbed végponttal nem tesztelték: csak szimulált fetch-et használtak. Az az állítás, hogy a Threads oEmbed token nélkül működik, egy Meta-bejelentésből származik, és nem ellenőrizték függetlenül; ha tokent kér, a bejegyzések betöltése sikertelen lesz. Az opcionális CORS-proxyt soha nem telepítették valódi fiókon, és egy nyilvános proxy látja a hozzáadott hivatkozásokat, és módosíthatja a válaszokat. A betöltött bejegyzések a Metától jönnek, amely látja az IP-címét.
 
-**Verzió:** 2.4.1 · **Utolsó frissítés:** 2026-12-27
+**Verzió:** 2.4.2 · **Utolsó frissítés:** 2026-12-27
 
 A felület nyelvei: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 

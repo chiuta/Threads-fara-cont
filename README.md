@@ -5,7 +5,7 @@
 <!-- p0-notice -->
 > **Limit:** Not tested against the real Meta oEmbed endpoint: only a simulated fetch was used. The claim that Threads oEmbed works without a token comes from a Meta announcement and was not independently verified; if a token is required, loading posts will fail. The optional CORS proxy was never deployed on a real account, and a public proxy sees the links you add and could alter responses. Posts that do load come from Meta, which sees your IP.
 
-**Version:** 2.4.1 · **Last updated:** 2026-12-27
+**Version:** 2.4.2 · **Last updated:** 2026-12-27
 
 **Status:** stable. **Offline:** no — posts load from Meta (graph.threads.net, embed.js) only when you add them; the interface, import/export and the local archive work without internet.
 

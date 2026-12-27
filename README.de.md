@@ -5,7 +5,7 @@
 <!-- p0-notice -->
 > **Grenze:** Nicht gegen den echten Meta-oEmbed-Endpunkt getestet: es wurde nur ein simuliertes fetch verwendet. Die Aussage, Threads-oEmbed funktioniere ohne Token, stammt aus einer Meta-Ankündigung und wurde nicht unabhängig überprüft; wird ein Token verlangt, schlägt das Laden der Beiträge fehl. Der optionale CORS-Proxy wurde nie auf einem echten Konto eingerichtet, und ein öffentlicher Proxy sieht die hinzugefügten Links und könnte Antworten verändern. Geladene Beiträge stammen von Meta, das Ihre IP sieht.
 
-**Version:** 2.4.1 · **Zuletzt aktualisiert:** 2026-12-27
+**Version:** 2.4.2 · **Zuletzt aktualisiert:** 2026-12-27
 
 Oberflächensprachen: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 
