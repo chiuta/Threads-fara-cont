@@ -5,7 +5,7 @@
 <!-- p0-notice -->
 > **Limită:** Netestat cu endpoint-ul oEmbed real al Meta: s-a folosit doar un fetch simulat. Afirmația că oEmbed Threads funcționează fără token provine dintr-un anunț Meta și nu a fost verificată independent; dacă este cerut un token, încărcarea postărilor eșuează. Proxy-ul CORS opțional nu a fost niciodată instalat pe un cont real, iar un proxy public vede linkurile adăugate și poate modifica răspunsurile. Postările care se încarcă vin de la Meta, care îți vede IP-ul.
 
-**Versiune:** 2.4.0 · **Ultima actualizare:** 2026-12-26
+**Versiune:** 2.4.1 · **Ultima actualizare:** 2026-12-27
 
 **Stare:** stabil. **Offline:** nu — postările se încarcă de la Meta (graph.threads.net, embed.js) doar când le adaugi; interfața, importul/exportul și arhiva locală funcționează fără internet.
 
