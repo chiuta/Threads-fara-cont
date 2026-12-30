@@ -1,6 +1,6 @@
 # Threads fără cont
 
-[English](README.md) · **Română** · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
+[English](README.md) · **Română** · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Українська](README.uk.md) · [Romani čhib](README.rmy.md) · [Türkçe](README.tr.md) · [Qırımtatarca](README.crh.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Čeština](README.cs.md) · [Polski](README.pl.md) · [Հայերեն](README.hy.md) · [Русиньскый язык](README.rue.md) · [Shqip](README.sq.md) · [Македонски](README.mk.md) · [Esperanto](README.eo.md) · [Latina](README.la.md)
 
 <!-- p0-notice -->
 > **Limită:** Netestat cu endpoint-ul oEmbed real al Meta: s-a folosit doar un fetch simulat. Afirmația că oEmbed Threads funcționează fără token provine dintr-un anunț Meta și nu a fost verificată independent; dacă este cerut un token, încărcarea postărilor eșuează. Proxy-ul CORS opțional nu a fost niciodată instalat pe un cont real, iar un proxy public vede linkurile adăugate și poate modifica răspunsurile. Postările care se încarcă vin de la Meta, care îți vede IP-ul.

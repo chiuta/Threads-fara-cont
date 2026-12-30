@@ -1,6 +1,6 @@
 # Threads fără cont
 
-[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Português** · [Deutsch](README.de.md) · [Magyar](README.hu.md)
+[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Português** · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Українська](README.uk.md) · [Romani čhib](README.rmy.md) · [Türkçe](README.tr.md) · [Qırımtatarca](README.crh.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Čeština](README.cs.md) · [Polski](README.pl.md) · [Հայերեն](README.hy.md) · [Русиньскый язык](README.rue.md) · [Shqip](README.sq.md) · [Македонски](README.mk.md) · [Esperanto](README.eo.md) · [Latina](README.la.md)
 
 <!-- p0-notice -->
 > **Limite:** Não testado com o endpoint oEmbed real da Meta: só foi usado um fetch simulado. A afirmação de que o oEmbed do Threads funciona sem token vem de um anúncio da Meta e não foi verificada de forma independente; se for exigido um token, o carregamento das publicações falhará. O proxy CORS opcional nunca foi instalado numa conta real, e um proxy público vê as ligações que adiciona e pode alterar as respostas. As publicações que carregam vêm da Meta, que vê o seu IP.
